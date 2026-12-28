@@ -219,6 +219,12 @@ a {
   gap: 18px;
 }
 
+.footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .section {
   padding: 40px 0;
   display: flex;
