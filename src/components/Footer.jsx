@@ -10,7 +10,7 @@ function Footer() {
       </div>
       <p>
         Built by{' '}
-        <a href="https://charlespuraportfolio.vercel.app" target="_blank" rel="noopener">Charles Pura</a> ·{' '}
+        <a href="https://charlespura.vercel.app" target="_blank" rel="noopener">Charles Pura</a> ·{' '}
         <a href="https://github.com/charlespura" target="_blank" rel="noopener">GitHub</a>
       </p>
     </footer>
